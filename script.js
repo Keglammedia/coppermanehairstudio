@@ -126,7 +126,7 @@ fetch("site.json", { cache: "no-store" })
     window.addEventListener("resize", updateArrows);
     strip.querySelectorAll("img").forEach(i => i.addEventListener("load", updateArrows));
     updateArrows();
-    if (!gallery.length) document.querySelector(".slider").hidden = true; $("galleryGrid").hidden = true;) $("galleryGrid").hidden = true;
+    if (!gallery.length) document.querySelector(".slider").hidden = true;
 
     // Social links
     [["Instagram", d.instagram], ["Facebook", d.facebook], ["TikTok", d.tiktok], ["YouTube", d.youtube]]
